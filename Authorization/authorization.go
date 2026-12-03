@@ -15,7 +15,7 @@ import (
 	"strings"
 	"time"
 
-	"golang.org/x/crypto/argon2"
+	"github.com/RavenGlobal-BE/argon2"
 	"golang.org/x/crypto/bcrypt"
 )
 
