@@ -3,6 +3,7 @@ module raven/auth
 go 1.27.3
 
 require (
+	github.com/RavenGlobal-BE/argon2 v0.59.0
 	github.com/bwmarrin/snowflake v0.3.0
 	github.com/gin-gonic/gin v1.12.0
 	github.com/golang-jwt/jwt/v5 v5.3.1
@@ -13,7 +14,6 @@ require (
 )
 
 require (
-	github.com/RavenGlobal-BE/argon2 v0.59.0 // indirect
 	github.com/bytedance/gopkg v0.1.4 // indirect
 	github.com/bytedance/sonic v1.15.4 // indirect
 	github.com/bytedance/sonic/loader v0.5.3 // indirect
