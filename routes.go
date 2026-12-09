@@ -912,13 +912,13 @@ func (a *App) setCountryCode(c *gin.Context) {
 		return
 	}
 
-	userIDInt, ok := userID.(int)
+	userIDInt, ok := userID.(int64)
 	if !ok {
 		c.JSON(400, gin.H{"error": "Invalid token"})
 		return
 	}
 
-	err := a.ur.SetCountryCode(int64(userIDInt), c.Query("set"))
+	err := a.ur.SetCountryCode(userIDInt, c.Query("set"))
 	if err != nil {
 		c.JSON(500, gin.H{"error": "Failed to set country code"})
 		return
